@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "pviyJkURpYM=",
+  "success": true,
+  "projectFilePath": "/home/victor/apps/dotnet/Reactivities/API/API.csproj",
+  "expectedPackageFiles": [
+    "/home/victor/.nuget/packages/microsoft.aspnetcore.openapi/9.0.11/microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "/home/victor/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
