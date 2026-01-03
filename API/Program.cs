@@ -11,6 +11,10 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 
 var app = builder.Build();
 
+// Note: for middleware, order matters! So we need to use CORS before MapControllers
+app.UseCors(x => x.AllowAnyHeader().AllowAnyMethod()
+    .WithOrigins("http://localhost:3000", "https://localhost:3000"));
+
 app.MapControllers();
 
 // Because we defined AppDbContext as a service, we would typically use it via dependency injection.
